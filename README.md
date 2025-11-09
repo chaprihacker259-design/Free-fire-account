@@ -1,0 +1,2 @@
+# Free-fire-account
+Shadow
